@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.dev-portable
+Python/
+PIL/
+/motor/*
+!/motor/ORIGEN.md
+*.mp4
+*.wav
+*.srt
+*.lnk
+*.zip
